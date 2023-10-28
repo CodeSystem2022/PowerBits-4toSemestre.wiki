@@ -14,7 +14,7 @@ Aquí encontraras detalles sobre la metodología de trabajo que seguimos en Powe
 |**JavaScript**  |  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="35" height="35"/> </a></p>|
 
 ## ▫ Contenidos semanales
-[**Semana - 14**]()
+[**Semana - 2**](https://github.com/CodeSystem2022/PowerBits-4toSemestre/releases/tag/Semana_2)
 
 ## ▫ Metodología de Trabajo
 
